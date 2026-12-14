@@ -8,7 +8,8 @@ credits: true
 # Look in _includes/feature for options to easily add features to the page
 ---
 
-{% include feature/jumbotron.html objectid="https://cdil.lib.uidaho.edu/images/palouse_sm.jpg" %}
+{% include feature/jumbotron.html objectid="lm_19530924_cover_fullpage.jpg<img width="66" height="17" alt="image" src="https://github.com/user-attachments/assets/508987c1-ffec-4588-93c5-e924e84ae2b6" />
+ %}
 
 {% include feature/nav-menu.html sections="About the Collection;About the About Page" %}
 
